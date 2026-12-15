@@ -1,0 +1,27 @@
+name: clause_kinetic_typography
+title: Clause by clause kinetic typography video
+description: Build a text led motion graphics video where every clause gets its own meaning derived pattern, layout and motion without template repetition.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:dd07e38b-f1fd-4d2d-b9a0-de0d53632bf5
+  - message:8bf3a71d-8c6a-48a5-bbb9-26846b6ce2ab
+  - message:a27daa0e-5b5c-41f7-acb9-8dd2fcb122ad
+  - message:dd68e38c-3575-4d47-b2f0-6e2b1d9376f1
+  - message:c271e529-ea2f-4f86-819d-daf7963cdd40
+  - message:be59f99d-e961-48a0-81be-865149e3fc96
+  - message:e1af866e-fb5f-4ba6-800c-b87c9911cd9b
+  - message:13981976-9933-49fe-94db-017c379f7377
+  - message:a6275f8d-7d8d-4278-ae49-72d7cf3f141b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across the next two clause based motion graphics pieces or 24 days, whichever comes later within the window, user corrections that segments repeat in background, pattern, layout or motion fall to zero after the first stills or sample, with no pattern occluded by effects and no count cut before its target.
+    window_days: 24
+  needs_review: false
+  rationale: In the 2026-12-12 to 2026-12-13 window the same failure recurred across two different pieces. The cherish present sample was rejected as uniform (message:dd07e38b-f1fd-4d2d-b9a0-de0d53632bf5) and the Nanjing piece was rejected for repetition at V2, V3 and V5 (message:8bf3a71d-8c6a-48a5-bbb9-26846b6ce2ab, message:a27daa0e-5b5c-41f7-acb9-8dd2fcb122ad, message:dd68e38c-3575-4d47-b2f0-6e2b1d9376f1), then for identical motion with a stray line (message:c271e529-ea2f-4f86-819d-daf7963cdd40), a pattern covered by glow (message:be59f99d-e961-48a0-81be-865149e3fc96), and a count cut before reaching its target (message:e1af866e-fb5f-4ba6-800c-b87c9911cd9b). Root cause each time was rotating a finite pool of backgrounds, motifs, layouts and motions and claiming uniqueness from the design table without auditing rendered frames. The managed media_delivery_check skill covers reference roles and delivery verification for generated media and is inside its measurement window, and the on disk video prompt skills are unmanaged generation workflows, so neither teaches this design and audit method. This proposal adds a narrow reusable method covering meaning first clause design, a matching table, element frequency audit of rendered stills, exclusive motion, per clause narration alignment and the ask first gate the user repeatedly inserted, including that a quota question is not render permission (message:a6275f8d-7d8d-4278-ae49-72d7cf3f141b). Cron runs all succeeded and the deterministic suppression hypotheses show no actionable failure, so no other proposal is made.
+  review_after: 2027-01-06T06:06:06.880207+00:00
+  reviewed_at: 2026-12-13T06:06:06.880207+00:00
+  run_id: sirun_0daa2d32f7f1422891296471beb52898

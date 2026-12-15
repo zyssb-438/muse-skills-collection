@@ -1,0 +1,284 @@
+{
+  "es": {
+    "1": {
+      "title": "Elefante en una cena incómoda",
+      "description": "Reconstrucción editorial del clip oficial para probar escala, oclusiones, reacciones y continuidad de la habitación.",
+      "content": "Un elefante fotorrealista se encuentra, de forma improbable, en un pequeño comedor de luz cálida durante una cena formal. Seis adultos están sentados alrededor de una mesa con asado, velas, flores y copas de vino. El elefante ocupa el fondo sin romper paredes ni muebles; alarga la trompa mientras los invitados lo descubren y reaccionan primero con sorpresa contenida y después con risas. Un único plano continuo a la altura de los ojos, con leve deriva de cámara en mano, miradas naturales, sombras de contacto creíbles, escala constante, lámparas cálidas, sonido ambiente, cubiertos discretos, sillas y una respiración suave del elefante. Sin cortes, invitados duplicados ni cambios en la mesa."
+    },
+    "2": {
+      "title": "Bebé panda rodando por una ladera",
+      "description": "Prompt oficial y conciso para estudiar continuidad corporal, contacto, pelaje y respuesta natural de cámara.",
+      "content": "Un bebé panda da volteretas cuesta abajo por una pequeña ladera cubierta de hierba."
+    },
+    "3": {
+      "title": "Vista previa oficial: audio sincronizado y continuidad del movimiento rápido",
+      "description": "Una reconstrucción transparente de la vista previa oficial de Muse Video que prueba seguimiento de instrucciones, continuidad temporal, sincronización de audio y movimiento rápido físicamente creíble.",
+      "content": "El prompt canónico se conserva en inglés para mantener la consistencia de ejecución; esta nota resume la intención localizada:\n\nA man juggles three oranges, adds a fourth, drops them all, and takes a bow anyway. Warm natural morning light, gentle slow motion. A single continuous approximately 10-second moment with a clear beginning, turn, and payoff. AUDIO: quiet room tone with crisp foley. Photorealistic, natural lighting and physics, believable real-world footage. Not a cartoon, not stylized."
+    },
+    "4": {
+      "title": "Exactamente cinco patitos suben un escalón",
+      "description": "Prompt estricto que mantiene cinco animales estables mientras una acción retrasada crea obstáculo y resolución.",
+      "content": "Una madre pato guía una fila de exactamente CINCO patitos hacia un bordillo; el quinto, el más pequeño, tropieza con el escalón y después salta para reunirse con los demás. Hay exactamente cinco patitos en total, los mismos durante todo el vídeo. Nunca añadas, elimines, dupliques ni cambies su número; mantén los cinco visibles y coherentes de principio a fin. Luz acogedora de lámpara interior, aspecto auténtico de vídeo doméstico y encuadre de cámara en mano ligeramente imperfecto. Un único momento continuo de unos 10 segundos con inicio, obstáculo y resolución claros. Audio: pasos palmeados suaves, pequeños píos, ambiente de sala, un roce en el bordillo y un pío alegre al conseguirlo el último patito."
+    },
+    "5": {
+      "title": "Paseo nocturno junto a un estanque semicongelado",
+      "description": "Escena inmersiva en primera persona con paso de cámara, nieve, reflejos, ambiente sonoro y punto de vista continuo.",
+      "content": "Punto de vista en primera persona paseando por el borde de un pequeño estanque medio helado en un parque suburbano nevado de noche. Juncos y espadañas con nieve bordean la orilla mientras cae nieve fresca. La luz naranja de las farolas se refleja suavemente en el agua oscura que sigue abierta. Atmósfera serena, con el leve fluir del agua sin congelar, una brisa entre los juncos, quietud amortiguada por la nieve y pasos suaves. Cámara de paseo natural en mano, cinematográfica y meditativa."
+    },
+    "6": {
+      "title": "Anuncio de limonada con gas Blush Fizz",
+      "description": "Spot de diez segundos que pone a prueba la estabilidad de la etiqueta, el líquido, las burbujas, la guarnición, el macro y el cierre de marca.",
+      "content": "Crea un anuncio de sobremesa luminoso de diez segundos para una limonada rosa con gas ficticia llamada «BLUSH FIZZ». Abre con una botella fría en diagonal sobre hielo picado, rodeada de limones, frambuesas, menta, pétalos rosa y condensación. Mantén legibles y sin cambios «BLUSH FIZZ» y «SPARKLING LEMONADE». Pasa a un macro lateral mientras la botella vierte la bebida rosa translúcida en un vaso alto con hielo, limón, frambuesas y menta. Conserva un chorro continuo, burbujas ascendentes, refracción realista, vidrio mojado y pequeñas salpicaduras. Termina con un plano hero del vaso lleno, su guarnición y el mismo logotipo ficticio abajo a la derecha. Estudio rosa y menta, luz difusa intensa, poca profundidad de campo, cámara de producto fluida y sonido nítido de vertido y efervescencia. Sin manos, personas, etiqueta deformada, texto extra ni fruta duplicada."
+    },
+    "7": {
+      "title": "Principio de Bernoulli con aire en stop motion",
+      "description": "Secuencia educativa de mesa que convierte presión, velocidad y sustentación en objetos legibles dentro de un único set.",
+      "content": "Vídeo educativo stop motion de 12 segundos sobre el principio de Bernoulli en una mesa artesanal. Usa flechas de papel, tarjetas de presión, un canal estrecho, una pelota ligera y dos tiras suspendidas. Empieza cenital con aire lento y flechas separadas: “LOW SPEED / HIGH PRESSURE”. Estrecha el canal, acelera las flechas y cambia a “HIGH SPEED / LOW PRESSURE”. En vista lateral, las tiras se acercan cuando pasa aire entre ellas; después la pelota flota en una corriente ascendente. Conserva materiales y mueve todo en pequeños pasos táctiles. Lámpara cálida, textura de papel, inglés nítido, planos fijos y Foley suave. Sin manos, fórmulas extra ni texto deformado."
+    },
+    "8": {
+      "title": "Revolcón de un panda bebé con continuidad facial",
+      "description": "Un caso respaldado por fuentes que explora «Revolcón de un panda bebé con continuidad facial», con instrucciones reutilizables y medios de resultado verificables.",
+      "content": "Versión localizada: conserva la intención visual, la continuidad del sujeto y todas las restricciones del prompt canónico en inglés.\n\nCreate an 8-second photorealistic nature video of a baby panda tumbling gently down a soft grassy slope in a bright meadow. Keep the panda’s facial features, fur pattern, body proportions, and eye line consistent through every movement. Start with a medium close-up as it loses balance and rolls naturally, then follow with a low, slightly wider camera move as it settles on the grass and looks toward the lens. Preserve one continuous meadow geography, stable daylight, believable contact with the ground, soft fur motion, and realistic inertia. Use clean natural ambience: light wind, grass rustle, small impacts, and a quiet panda vocalization. No cuts, morphing, duplicated animals, floating limbs, text, subtitles, or watermarks."
+    },
+    "9": {
+      "title": "Prueba oficial de capacidades: audio nativo y continuidad temporal",
+      "description": "Una reconstrucción transparente de la introducción oficial de Meta a Muse Video, diseñada para probar seguimiento, fidelidad visual, continuidad temporal, sincronización de audio y movimiento rápido creíble.",
+      "content": "El prompt canónico se conserva en inglés para mantener la consistencia de ejecución; esta nota resume la intención localizada:\n\nCreate an 8-second photorealistic video that tests prompt adherence, visual fidelity, temporal consistency, audio-video synchronization, and physically accurate fast motion. A courier sprints through a rain-slick urban plaza, vaults a low barrier, and slides to a stop beside a ringing bicycle bell. Keep the same subject, clothing, architecture, lighting, and wet-ground geometry throughout one continuous shot. Sync footsteps, fabric movement, water splashes, and the bell with visible actions. Use a stabilized handheld camera move with believable inertia, contact, and motion blur. No cuts, duplicated limbs, geometry drift, invented captions, or watermarks."
+    }
+  },
+  "de": {
+    "1": {
+      "title": "Elefant bei einer peinlichen Dinnerparty",
+      "description": "Redaktionelle Rekonstruktion des offiziellen Clips zu Maßstab, Verdeckung, Reaktionen und Raumkontinuität.",
+      "content": "Ein fotorealistischer Elefant steht während eines formellen Abendessens auf unwahrscheinliche Weise in einem kleinen, warm beleuchteten Esszimmer. Sechs Erwachsene sitzen an einem Tisch mit Braten, Kerzen, Blumen und Weingläsern. Der Elefant füllt den hinteren Raum, ohne Wände oder Möbel zu beschädigen; sein Rüssel reicht nach vorn, während die Gäste ihn bemerken und erst verhalten überrascht, dann lachend reagieren. Eine durchgehende Einstellung auf Augenhöhe mit sanftem Handkamera-Drift, natürlichen Blickachsen, glaubwürdigen Kontaktschatten, gleichbleibender Elefantengröße, warmen Lampen, Raumton, leisem Besteck, Stuhlbewegungen und einem sanften Atemzug. Keine Schnitte, keine doppelten Gäste, keine veränderte Tischanordnung."
+    },
+    "2": {
+      "title": "Panda-Baby rollt einen Grashang hinunter",
+      "description": "Metas knapper Tierbewegungs-Prompt für Körperkontinuität, Kontaktphysik, Fell und natürliche Kamera.",
+      "content": "Ein Panda-Baby purzelt kopfüber einen kleinen Grashang hinunter."
+    },
+    "3": {
+      "title": "Offizielle Vorschau: synchroner Ton und Kontinuität bei schneller Bewegung",
+      "description": "Eine transparent gekennzeichnete Rekonstruktion aus Metas offizieller Muse-Video-Vorschau, die Befolgung, zeitliche Kontinuität, Tonsynchronität und physikalisch glaubwürdige schnelle Bewegung prüft.",
+      "content": "Der kanonische Prompt bleibt zur konsistenten Ausführung auf Englisch; diese Notiz fasst die lokalisierte Absicht zusammen:\n\nA man juggles three oranges, adds a fourth, drops them all, and takes a bow anyway. Warm natural morning light, gentle slow motion. A single continuous approximately 10-second moment with a clear beginning, turn, and payoff. AUDIO: quiet room tone with crisp foley. Photorealistic, natural lighting and physics, believable real-world footage. Not a cartoon, not stylized."
+    },
+    "4": {
+      "title": "Genau fünf Entenküken steigen eine Stufe hinauf",
+      "description": "Strenger Kontinuitäts-Prompt mit fünf stabilen Tieren, einem Hindernis und klarer Auflösung.",
+      "content": "Eine Entenmutter führt eine Reihe von genau FÜNF Küken zu einer Bordsteinkante; das fünfte und kleinste kämpft mit der Stufe und hüpft dann zu den anderen. Insgesamt sind es genau fünf Küken, durchgehend dieselben. Niemals Küken hinzufügen, entfernen, duplizieren oder ihre Anzahl ändern; alle fünf von Anfang bis Ende sichtbar und konsistent halten. Gemütliches Lampenlicht, authentische Heimvideo-Optik und leicht unperfekte Handkamera. Ein durchgehender Moment von etwa 10 Sekunden mit Anfang, Hindernis und Auflösung. Audio: leise Schwimmfußschritte, Piepsen, Raumton, ein Kratzen an der Kante und ein helles Piepsen beim Erfolg des letzten Kükens."
+    },
+    "5": {
+      "title": "Nachtspaziergang an einem halb gefrorenen Teich",
+      "description": "Immersive Ich-Perspektive mit Gehbewegung, Schnee, Spiegelungen, Umgebungston und ununterbrochenem Blick.",
+      "content": "Ich-Perspektive bei einem Spaziergang am Rand eines kleinen halb gefrorenen Teichs in einem verschneiten Vorstadtpark bei Nacht. Schneebedeckte Gräser und Rohrkolben säumen das Ufer; frischer Schnee fällt sanft. Warmes oranges Laternenlicht spiegelt sich auf dem dunklen offenen Wasser. Ruhige Naturgeräusche: leises Rinnen ungefrorenen Wassers, Wind im Schilf, schneegedämpfte Stille und sanfte Schritte. Natürliche Handkamera beim Gehen, filmisch und meditativ."
+    },
+    "6": {
+      "title": "Blush-Fizz-Werbefilm für prickelnde Limonade",
+      "description": "Zehnsekündiger Getränkespot für stabile Etiketten, Flüssigkeitsbewegung, Bläschen, Garniturkontinuität, Makrofokus und Markenabschluss.",
+      "content": "Erzeuge einen hellen zehnsekündigen Tischwerbespot für die fiktive rosafarbene Sprudellimonade „BLUSH FIZZ“. Beginne mit einer kalten Glasflasche diagonal in Crushed Ice, umgeben von Zitronenhälften, Himbeeren, Minze, blassrosa Blütenblättern und Kondenswasser. Die Aufschriften „BLUSH FIZZ“ und „SPARKLING LEMONADE“ bleiben exakt lesbar. Wechsle in eine seitliche Makroaufnahme: Die Flasche gießt durchgehend transparente rosafarbene Limonade in ein hohes Glas mit Eis, Zitronenscheiben, Himbeeren und Minze. Zeige aufsteigende Bläschen, echte Lichtbrechung, nasses Glas und kleine Spritzer, ohne Produkt oder Garnitur zu verändern. Ende mit einer Hero-Nahaufnahme des vollen Glases samt Garnitur und demselben fiktiven Logo unten rechts. Rosa-Mint-Studio, helles diffuses Licht, geringe Schärfentiefe, sanfte Produktkamera sowie klare Gieß- und Sprudelgeräusche. Keine Hände, Menschen, verzogenen Etiketten, Zusatztexte oder doppelten Früchte."
+    },
+    "7": {
+      "title": "Bernoulli-Prinzip mit Stop-Motion-Luftstrom",
+      "description": "Eine pädagogische Tischsequenz, die Druck, Geschwindigkeit und Auftrieb mit lesbaren Requisiten in einem Set erklärt.",
+      "content": "12-sekündiges Stop-Motion-Lehrvideo zum Bernoulli-Prinzip auf einem handgefertigten Klassenzimmertisch. Papierpfeile, Druckkarten, enger Papierkanal, leichter Ball und zwei hängende Papierstreifen. Draufsicht: langsamer Luftstrom und weit gesetzte Pfeile „LOW SPEED / HIGH PRESSURE“. Kanal verengen, Pfeile beschleunigen und Karten zu „HIGH SPEED / LOW PRESSURE“ wechseln. Seitenansicht: Streifen nähern sich im Luftstrom; danach schwebt der Ball im Aufwind. Einheitliche Materialien, kleine fühlbare Schritte, warme Tischlampe, Papiertextur, klare englische Beschriftung, feste Ansichten und sanfte Geräusche. Keine Hände, Zusatzformeln oder verzerrte Schrift."
+    },
+    "8": {
+      "title": "Baby-Panda-Rolle mit konsistenten Gesichtszügen",
+      "description": "Ein quellenbelegter Fall zu „Baby-Panda-Rolle mit konsistenten Gesichtszügen“ mit wiederverwendbaren Anweisungen und überprüfbaren Ergebnismedien.",
+      "content": "Lokalisierte Fassung: Bewahre die visuelle Absicht, die Motivkontinuität und alle Einschränkungen des englischen kanonischen Prompts.\n\nCreate an 8-second photorealistic nature video of a baby panda tumbling gently down a soft grassy slope in a bright meadow. Keep the panda’s facial features, fur pattern, body proportions, and eye line consistent through every movement. Start with a medium close-up as it loses balance and rolls naturally, then follow with a low, slightly wider camera move as it settles on the grass and looks toward the lens. Preserve one continuous meadow geography, stable daylight, believable contact with the ground, soft fur motion, and realistic inertia. Use clean natural ambience: light wind, grass rustle, small impacts, and a quiet panda vocalization. No cuts, morphing, duplicated animals, floating limbs, text, subtitles, or watermarks."
+    },
+    "9": {
+      "title": "Offizieller Fähigkeitstest: nativer Ton und zeitliche Kontinuität",
+      "description": "Eine transparent gekennzeichnete Rekonstruktion aus Metas offizieller Muse-Video-Einführung zur Prüfung von Prompttreue, visueller Detailtreue, zeitlicher Kontinuität, Tonsynchronität und physikalisch glaubwürdiger schneller Bewegung.",
+      "content": "Der kanonische Prompt bleibt zur konsistenten Ausführung auf Englisch; diese Notiz fasst die lokalisierte Absicht zusammen:\n\nCreate an 8-second photorealistic video that tests prompt adherence, visual fidelity, temporal consistency, audio-video synchronization, and physically accurate fast motion. A courier sprints through a rain-slick urban plaza, vaults a low barrier, and slides to a stop beside a ringing bicycle bell. Keep the same subject, clothing, architecture, lighting, and wet-ground geometry throughout one continuous shot. Sync footsteps, fabric movement, water splashes, and the bell with visible actions. Use a stabilized handheld camera move with believable inertia, contact, and motion blur. No cuts, duplicated limbs, geometry drift, invented captions, or watermarks."
+    }
+  },
+  "fr": {
+    "1": {
+      "title": "Un éléphant à un dîner gênant",
+      "description": "Reconstruction éditoriale du clip officiel pour tester échelle, occlusions, réactions et continuité de la pièce.",
+      "content": "Un éléphant photoréaliste se tient de façon improbable dans une petite salle à manger chaleureusement éclairée pendant un dîner formel. Six adultes sont assis autour d'une table avec rôti, bougies, fleurs et verres de vin. L'éléphant occupe le fond sans briser murs ni meubles ; sa trompe avance tandis que les convives le remarquent et passent d'une surprise retenue au rire. Un seul plan continu à hauteur des yeux, légère dérive à main levée, regards naturels, ombres de contact crédibles, échelle constante, lampes chaudes, ambiance de pièce, couverts discrets, mouvements de chaises et souffle doux de l'éléphant. Aucun raccord, invité dupliqué ni changement de table."
+    },
+    "2": {
+      "title": "Un bébé panda dévale une pente herbeuse",
+      "description": "Prompt animalier officiel et concis pour étudier continuité du corps, contacts, fourrure et caméra naturelle.",
+      "content": "Un bébé panda dégringole tête par-dessus pattes le long d'une petite pente herbeuse."
+    },
+    "3": {
+      "title": "Aperçu officiel : audio synchronisé et continuité des mouvements rapides",
+      "description": "Une reconstruction explicitement signalée de l’aperçu officiel de Muse Video, pour tester le respect du prompt, la continuité temporelle, la synchronisation audio et les mouvements rapides crédibles.",
+      "content": "Le prompt canonique reste en anglais pour garantir une exécution cohérente ; cette note résume l’intention localisée :\n\nA man juggles three oranges, adds a fourth, drops them all, and takes a bow anyway. Warm natural morning light, gentle slow motion. A single continuous approximately 10-second moment with a clear beginning, turn, and payoff. AUDIO: quiet room tone with crisp foley. Photorealistic, natural lighting and physics, believable real-world footage. Not a cartoon, not stylized."
+    },
+    "4": {
+      "title": "Exactement cinq canetons franchissent une marche",
+      "description": "Prompt strict qui maintient cinq animaux stables pendant qu'un retard crée obstacle et résolution.",
+      "content": "Une cane mène une file d'exactement CINQ canetons vers une bordure ; le cinquième, le plus petit, bute sur la marche puis saute pour rejoindre les autres. Il y a exactement cinq canetons au total, les mêmes pendant toute la vidéo. Ne jamais en ajouter, retirer, dupliquer ni modifier le nombre ; garder les cinq visibles et cohérents du début à la fin. Lumière intérieure chaleureuse, aspect authentique de vidéo familiale, cadrage à main levée légèrement imparfait. Un seul moment continu d'environ 10 secondes avec début, obstacle et résolution. Audio : petits pas palmés, pépiements, ambiance de pièce, frottement sur la bordure puis pépiement vif quand le dernier réussit."
+    },
+    "5": {
+      "title": "Marche nocturne près d'un étang à moitié gelé",
+      "description": "POV immersif fondé sur la marche, la neige, les reflets, l'ambiance sonore et un regard continu.",
+      "content": "Point de vue à la première personne longeant un petit étang à moitié gelé dans un parc de banlieue enneigé, la nuit. Roseaux et massettes poudrés de neige bordent la rive sous une chute légère de neige fraîche. La lumière orange des lampadaires se reflète doucement sur l'eau sombre encore libre. Ambiance paisible : faible ruissellement, brise dans les roseaux, silence étouffé par la neige et pas délicats. Caméra à main naturelle, cinématographique et méditative."
+    },
+    "6": {
+      "title": "Film publicitaire pour la limonade pétillante Blush Fizz",
+      "description": "Spot boisson de dix secondes testant stabilité de l'étiquette, liquide, bulles, garniture, mise au point macro et signature de marque.",
+      "content": "Créez une publicité de table lumineuse de dix secondes pour une limonade rose pétillante fictive appelée « BLUSH FIZZ ». Ouvrez sur une bouteille froide posée en diagonale dans de la glace pilée, avec citrons, framboises, menthe, pétales roses et condensation. Gardez « BLUSH FIZZ » et « SPARKLING LEMONADE » parfaitement lisibles et inchangés. Passez à un macro latéral tandis que la bouteille verse un flot continu de limonade rose translucide dans un verre haut rempli de glace, citron, framboises et menthe. Montrez bulles montantes, réfraction réaliste, verre mouillé et petites éclaboussures sans modifier le produit ni les garnitures. Terminez par un plan héro serré du verre plein, garni, avec le même logo fictif en bas à droite. Studio rose et menthe, lumière diffuse claire, faible profondeur de champ, mouvement fluide et sons nets de versement et d'effervescence. Ni mains, ni personnes, ni étiquette déformée, ni texte supplémentaire, ni fruits dupliqués."
+    },
+    "7": {
+      "title": "Principe de Bernoulli en flux d’air stop motion",
+      "description": "Séquence pédagogique de table qui matérialise pression, vitesse et portance dans un décor stop motion cohérent.",
+      "content": "Vidéo pédagogique stop motion de 12 secondes sur le principe de Bernoulli, sur une table artisanale. Utilisez flèches en papier, cartes de pression, canal étroit, balle légère et deux bandes suspendues. Commencez en plongée avec un flux lent et des flèches espacées: « LOW SPEED / HIGH PRESSURE ». Resserrez le canal, accélérez les flèches et passez à « HIGH SPEED / LOW PRESSURE ». De côté, les bandes se rapprochent lorsque l’air passe entre elles, puis la balle flotte dans un courant ascendant. Matériaux cohérents, petits déplacements tactiles, lampe chaude, papier visible, anglais net, plans fixes et Foley doux. Sans mains, formules supplémentaires ni texte déformé."
+    },
+    "8": {
+      "title": "Roulade d’un bébé panda avec continuité du visage",
+      "description": "Un cas documenté par une source autour de « Roulade d’un bébé panda avec continuité du visage », avec des instructions réutilisables et un résultat vérifiable.",
+      "content": "Version localisée : conservez l’intention visuelle, la continuité du sujet et toutes les contraintes du prompt canonique anglais.\n\nCreate an 8-second photorealistic nature video of a baby panda tumbling gently down a soft grassy slope in a bright meadow. Keep the panda’s facial features, fur pattern, body proportions, and eye line consistent through every movement. Start with a medium close-up as it loses balance and rolls naturally, then follow with a low, slightly wider camera move as it settles on the grass and looks toward the lens. Preserve one continuous meadow geography, stable daylight, believable contact with the ground, soft fur motion, and realistic inertia. Use clean natural ambience: light wind, grass rustle, small impacts, and a quiet panda vocalization. No cuts, morphing, duplicated animals, floating limbs, text, subtitles, or watermarks."
+    },
+    "9": {
+      "title": "Test officiel des capacités : audio natif et continuité temporelle",
+      "description": "Une reconstruction explicitement signalée de l’introduction officielle de Meta à Muse Video, conçue pour tester le respect du prompt, la fidélité visuelle, la continuité temporelle, la synchronisation audio et les mouvements rapides crédibles.",
+      "content": "Le prompt canonique reste en anglais pour garantir une exécution cohérente ; cette note résume l’intention localisée :\n\nCreate an 8-second photorealistic video that tests prompt adherence, visual fidelity, temporal consistency, audio-video synchronization, and physically accurate fast motion. A courier sprints through a rain-slick urban plaza, vaults a low barrier, and slides to a stop beside a ringing bicycle bell. Keep the same subject, clothing, architecture, lighting, and wet-ground geometry throughout one continuous shot. Sync footsteps, fabric movement, water splashes, and the bell with visible actions. Use a stabilized handheld camera move with believable inertia, contact, and motion blur. No cuts, duplicated limbs, geometry drift, invented captions, or watermarks."
+    }
+  },
+  "ja": {
+    "1": {
+      "title": "気まずいディナーパーティーの象",
+      "description": "公式映像を編集的に再構成し、スケール、遮蔽、反応、室内の連続性を試します。",
+      "content": "フォーマルな夕食会が開かれる小さな暖色照明のダイニングに、フォトリアルな実物大の象があり得ない形で立っている。6人の大人がロースト料理、ろうそく、花、ワイングラスのあるテーブルを囲む。象は壁や家具を壊さず部屋の奥を満たし、鼻を前へ伸ばす。客は象に気づき、抑えた驚きから笑いへ変わる。目線の高さのワンカットで、わずかな手持ちの揺れ、自然な視線、説得力ある接地影、一定の象の大きさ、暖かな実用灯、室内音、静かな食器音、椅子の動き、象の柔らかな息を入れる。カット、客の複製、テーブル配置の変化は禁止。"
+    },
+    "2": {
+      "title": "草の斜面を転がるパンダの赤ちゃん",
+      "description": "身体の連続性、接触物理、毛並み、自然なカメラ反応を試す公式の短い動物プロンプトです。",
+      "content": "パンダの赤ちゃんが小さな草の斜面を頭から何度も転がり落ちる。"
+    },
+    "3": {
+      "title": "公式プレビュー：音声同期と高速動作の連続性",
+      "description": "Meta公式Muse Videoプレビューを透明に再構成し、プロンプト追従、時間的一貫性、音声同期、物理的に正確な高速動作を検証するケース。",
+      "content": "実行結果の一貫性を保つため、基準プロンプトは英語のまま掲載します。以下はローカライズした意図の要約です：\n\nA man juggles three oranges, adds a fourth, drops them all, and takes a bow anyway. Warm natural morning light, gentle slow motion. A single continuous approximately 10-second moment with a clear beginning, turn, and payoff. AUDIO: quiet room tone with crisp foley. Photorealistic, natural lighting and physics, believable real-world footage. Not a cartoon, not stylized."
+    },
+    "4": {
+      "title": "ちょうど5羽のアヒルの子が段差を上る",
+      "description": "5羽を固定したまま、遅れた1羽の障害と成功で物語を作る厳密な連続性プロンプトです。",
+      "content": "母ガモがちょうど5羽の子ガモを一列に連れて段差へ向かう。5羽目で最も小さい子ガモが段差に苦戦し、跳び上がって仲間に追いつく。子ガモは合計で必ず5羽、動画全体を通して同じ5羽にする。追加、削除、複製、数の変更は禁止し、最初から最後まで5羽を見える状態で一貫させる。暖かな室内ランプ、自然なホームビデオ風、少し不完全な手持ち構図。始まり、障害、成功が明確な約10秒のワンカット。音声：水かきの足音、小さな鳴き声、室内音、段差を擦る音、最後の1羽が成功したときの明るい鳴き声。"
+    },
+    "5": {
+      "title": "半分凍った池のそばを歩く夜",
+      "description": "歩行の揺れ、雪、反射、環境音、途切れない視点で構成する没入型一人称シーンです。",
+      "content": "雪の積もる郊外の公園で、夜、小さな半分凍った池の縁を歩く一人称視点。雪をかぶったアシやガマが岸辺に並び、新雪が静かに降る。暖かなオレンジ色の街灯が暗い開水面に柔らかく反射する。凍っていない水のかすかな流れ、アシを抜ける風、雪に吸われた遠い静けさ、雪上の穏やかな足音。自然な歩行の手持ちカメラ、映画的で瞑想的。"
+    },
+    "6": {
+      "title": "炭酸レモネード「Blush Fizz」の商品映像",
+      "description": "ラベルの安定、液体と気泡、飾りの連続性、マクロ撮影、ブランドの締めを試す10秒の飲料広告です。",
+      "content": "架空のピンク色炭酸レモネード「BLUSH FIZZ」の明るい10秒商品広告を制作する。砕いた氷の上に冷えたガラス瓶を斜めに置き、半切りレモン、ラズベリー、ミント、薄桃色の花びら、結露を添えて始める。ラベルの「BLUSH FIZZ」と「SPARKLING LEMONADE」は正確に読み取れ、変化しない。横からのマクロへ切り替え、瓶から透明感のある桃色の飲料を、氷、レモン、ラズベリー、ミント入りの背の高いグラスへ途切れず注ぐ。上昇する泡、自然な屈折、濡れたガラス、小さな飛沫を見せ、瓶や飾りの数は変えない。最後は満たされたグラスと飾り、右下の同じ架空ロゴを寄りで見せる。ピンクとミントのスタジオ、明るい拡散光、浅い被写界深度、滑らかな商品カメラ、鮮明な注水音と発泡音。手、人物、歪んだラベル、追加文字、果物の複製は禁止。"
+    },
+    "7": {
+      "title": "ストップモーションの気流で示すベルヌーイの原理",
+      "description": "圧力、速度、揚力を読みやすい実物小道具で示し、一貫したストップモーションセットを保つ教育映像。",
+      "content": "手作りの教室机でベルヌーイの原理を説明する12秒のストップモーション教育映像。紙の矢印、圧力カード、細い紙の通路、軽い球、吊した2本の紙帯を使う。俯瞰で、ゆっくりした気流と間隔の広い矢印「LOW SPEED / HIGH PRESSURE」から開始。通路を狭め、矢印を速く動かし「HIGH SPEED / LOW PRESSURE」に替える。横から、間を流れる空気で紙帯が互いに持ち上がる様子、続いて上昇気流に浮く球を示す。小さな手触りのある刻みで動かし、素材を統一。暖かな卓上灯、紙の質感、明瞭な英語、固定俯瞰と近接側面、穏やかな効果音。手、余分な式、崩れた文字なし。"
+    },
+    "8": {
+      "title": "顔の連続性を保つ子パンダの転がり",
+      "description": "「顔の連続性を保つ子パンダの転がり」を検証可能な結果メディアと再利用できる指示で試す、出典付きのケースです。",
+      "content": "ローカライズ版：英語の基準プロンプトにある視覚的意図、被写体の連続性、すべての制約を維持します。\n\nCreate an 8-second photorealistic nature video of a baby panda tumbling gently down a soft grassy slope in a bright meadow. Keep the panda’s facial features, fur pattern, body proportions, and eye line consistent through every movement. Start with a medium close-up as it loses balance and rolls naturally, then follow with a low, slightly wider camera move as it settles on the grass and looks toward the lens. Preserve one continuous meadow geography, stable daylight, believable contact with the ground, soft fur motion, and realistic inertia. Use clean natural ambience: light wind, grass rustle, small impacts, and a quiet panda vocalization. No cuts, morphing, duplicated animals, floating limbs, text, subtitles, or watermarks."
+    },
+    "9": {
+      "title": "公式能力検証：ネイティブ音声と時間的連続性",
+      "description": "プロンプト追従、視覚的忠実度、時間的一貫性、音声同期、物理的に正確な高速動作を検証するMeta公式Muse Video紹介の透明な再構成。",
+      "content": "実行結果の一貫性を保つため、基準プロンプトは英語のまま掲載します。以下はローカライズした意図の要約です：\n\nCreate an 8-second photorealistic video that tests prompt adherence, visual fidelity, temporal consistency, audio-video synchronization, and physically accurate fast motion. A courier sprints through a rain-slick urban plaza, vaults a low barrier, and slides to a stop beside a ringing bicycle bell. Keep the same subject, clothing, architecture, lighting, and wet-ground geometry throughout one continuous shot. Sync footsteps, fabric movement, water splashes, and the bell with visible actions. Use a stabilized handheld camera move with believable inertia, contact, and motion blur. No cuts, duplicated limbs, geometry drift, invented captions, or watermarks."
+    }
+  },
+  "ko": {
+    "1": {
+      "title": "어색한 만찬의 코끼리",
+      "description": "공식 미리보기 장면을 재구성해 크기, 가림, 반응, 실내 연속성을 시험합니다.",
+      "content": "격식 있는 저녁 식사가 열리는 작고 따뜻한 조명의 식당 안에 실사 같은 코끼리가 뜻밖에도 서 있다. 성인 여섯 명이 구운 요리, 촛불, 꽃, 와인 잔이 놓인 테이블에 둘러앉아 있다. 코끼리는 벽이나 가구를 부수지 않은 채 방 뒤편을 가득 채우고 코를 앞으로 뻗는다. 손님들은 코끼리를 알아차리고 절제된 놀라움에서 웃음으로 반응한다. 눈높이의 단일 연속 샷, 미세한 핸드헬드 드리프트, 자연스러운 시선, 믿을 만한 접촉 그림자, 일정한 코끼리 크기, 따뜻한 실내등, 방의 환경음, 조용한 식기와 의자 소리, 부드러운 코끼리 숨소리. 컷, 중복 손님, 테이블 배치 변화는 없다."
+    },
+    "2": {
+      "title": "풀밭 비탈을 구르는 아기 판다",
+      "description": "몸의 연속성, 접촉 물리, 털, 자연스러운 카메라 반응을 살피는 짧은 공식 프롬프트입니다.",
+      "content": "아기 판다가 작은 풀밭 비탈을 머리부터 재주넘듯 굴러 내려간다."
+    },
+    "3": {
+      "title": "공식 프리뷰: 오디오 동기화와 빠른 움직임의 연속성",
+      "description": "Meta의 공식 Muse Video 프리뷰를 투명하게 재구성해 프롬프트 준수, 시간적 연속성, 오디오 동기화, 물리적으로 자연스러운 빠른 움직임을 검증하는 사례입니다.",
+      "content": "실행 결과의 일관성을 위해 기준 프롬프트는 영어로 유지합니다. 다음은 현지화된 의도의 요약입니다:\n\nA man juggles three oranges, adds a fourth, drops them all, and takes a bow anyway. Warm natural morning light, gentle slow motion. A single continuous approximately 10-second moment with a clear beginning, turn, and payoff. AUDIO: quiet room tone with crisp foley. Photorealistic, natural lighting and physics, believable real-world footage. Not a cartoon, not stylized."
+    },
+    "4": {
+      "title": "정확히 다섯 마리 오리가 턱을 오르기",
+      "description": "다섯 마리를 유지하면서 마지막 한 마리의 지연 행동으로 장애와 해결을 만드는 엄격한 프롬프트입니다.",
+      "content": "어미 오리가 정확히 다섯 마리의 새끼 오리를 한 줄로 이끌고 턱으로 향한다. 다섯 번째이자 가장 작은 새끼가 턱에서 애를 먹다가 뛰어올라 다시 합류한다. 전체 영상에서 새끼 오리는 정확히 다섯 마리이며 처음부터 끝까지 같은 개체다. 추가, 삭제, 복제하거나 수를 바꾸지 말고 다섯 마리를 모두 보이게 일관되게 유지한다. 아늑한 실내 램프, 실제 홈비디오 느낌, 약간 불완전한 핸드헬드 구도. 시작, 장애물, 해결이 분명한 약 10초의 연속 순간. 오디오: 부드러운 물갈퀴 발소리, 작은 울음, 방의 환경음, 턱에 긁히는 소리, 마지막 새끼가 성공할 때 밝은 울음."
+    },
+    "5": {
+      "title": "반쯤 언 연못 옆 야간 산책",
+      "description": "걷는 흔들림, 눈, 반사, 환경음, 끊김 없는 시점을 중심으로 한 몰입형 1인칭 장면입니다.",
+      "content": "눈 내린 교외 공원의 작은 반쯤 언 연못 가장자리를 밤에 걷는 1인칭 시점. 눈 덮인 갈대와 부들이 둑을 따라 서 있고 새 눈이 부드럽게 내린다. 따뜻한 주황색 가로등이 어두운 열린 물에 은은히 반사된다. 얼지 않은 물의 미세한 흐름, 갈대 사이의 바람, 눈에 눌린 먼 고요, 부드러운 눈길 발소리. 자연스러운 보행 핸드헬드 카메라, 영화적이고 명상적이다."
+    },
+    "6": {
+      "title": "블러시 피즈 탄산 레모네이드 제품 영상",
+      "description": "라벨 안정성, 액체 움직임, 기포, 장식 연속성, 매크로 초점과 브랜드 마무리를 시험하는 10초 음료 광고입니다.",
+      "content": "가상의 분홍 탄산 레모네이드 ‘BLUSH FIZZ’를 위한 밝은 10초 테이블 광고를 만든다. 차가운 유리병을 으깬 얼음 위에 대각선으로 놓고 레몬 반쪽, 라즈베리, 민트, 연분홍 꽃잎, 물방울을 배치해 시작한다. 크림색 라벨의 ‘BLUSH FIZZ’와 ‘SPARKLING LEMONADE’는 정확히 읽히고 변하지 않는다. 옆면 매크로 샷으로 전환해 병이 얼음, 레몬 조각, 라즈베리, 민트가 든 긴 유리잔에 투명한 분홍 레모네이드를 끊김 없이 붓는다. 올라오는 기포, 사실적인 굴절, 젖은 유리와 작은 튐을 보여 주되 병과 장식 수는 바꾸지 않는다. 가득 찬 잔, 레몬 휠, 라즈베리, 민트와 오른쪽 아래 같은 가상 로고의 클로즈업으로 끝낸다. 분홍과 민트색 스튜디오, 밝은 확산광, 얕은 심도, 부드러운 제품 카메라, 선명한 따르는 소리와 탄산음. 손과 사람, 뒤틀린 라벨, 추가 글자, 복제 과일은 없다."
+    },
+    "7": {
+      "title": "스톱모션 공기 흐름으로 설명하는 베르누이 원리",
+      "description": "압력, 속도와 양력을 읽기 쉬운 실제 소품으로 보여 주며 하나의 스톱모션 세트를 유지하는 교육 영상.",
+      "content": "수제 교실 테이블에서 베르누이 원리를 설명하는 12초 스톱모션 교육 영상. 종이 화살표, 압력 카드, 좁은 종이 통로, 가벼운 공, 매단 종이 띠 두 개를 사용한다. 위에서 느린 공기와 넓은 간격의 “LOW SPEED / HIGH PRESSURE” 화살표로 시작한다. 통로를 좁혀 화살표를 빠르게 움직이고 “HIGH SPEED / LOW PRESSURE”로 바꾼다. 옆면에서 두 종이 띠 사이로 공기가 지나가며 서로 가까워지는 모습, 이어 상승 기류에 공이 뜨는 모습을 보여 준다. 모든 소품은 동일한 재질과 작은 촉각적 단계로 움직인다. 따뜻한 스탠드 조명, 종이 질감, 선명한 영어, 고정된 탑뷰와 측면 클로즈업, 부드러운 효과음. 손, 추가 수식, 깨진 글자 없음."
+    },
+    "8": {
+      "title": "얼굴 연속성을 유지하는 아기 판다 구르기",
+      "description": "검증 가능한 결과 미디어와 재사용 가능한 지침으로 '얼굴 연속성을 유지하는 아기 판다 구르기'을 테스트하는 출처 기반 사례입니다.",
+      "content": "현지화 버전: 영어 기준 프롬프트의 시각적 의도, 피사체 연속성, 모든 제약을 유지합니다.\n\nCreate an 8-second photorealistic nature video of a baby panda tumbling gently down a soft grassy slope in a bright meadow. Keep the panda’s facial features, fur pattern, body proportions, and eye line consistent through every movement. Start with a medium close-up as it loses balance and rolls naturally, then follow with a low, slightly wider camera move as it settles on the grass and looks toward the lens. Preserve one continuous meadow geography, stable daylight, believable contact with the ground, soft fur motion, and realistic inertia. Use clean natural ambience: light wind, grass rustle, small impacts, and a quiet panda vocalization. No cuts, morphing, duplicated animals, floating limbs, text, subtitles, or watermarks."
+    },
+    "9": {
+      "title": "공식 기능 검증: 네이티브 오디오와 시간적 연속성",
+      "description": "프롬프트 준수, 시각적 충실도, 시간적 연속성, 오디오 동기화와 물리적으로 자연스러운 빠른 동작을 검증하는 Meta 공식 Muse Video 소개의 투명한 재구성입니다.",
+      "content": "실행 결과의 일관성을 위해 기준 프롬프트는 영어로 유지합니다. 다음은 현지화된 의도의 요약입니다:\n\nCreate an 8-second photorealistic video that tests prompt adherence, visual fidelity, temporal consistency, audio-video synchronization, and physically accurate fast motion. A courier sprints through a rain-slick urban plaza, vaults a low barrier, and slides to a stop beside a ringing bicycle bell. Keep the same subject, clothing, architecture, lighting, and wet-ground geometry throughout one continuous shot. Sync footsteps, fabric movement, water splashes, and the bell with visible actions. Use a stabilized handheld camera move with believable inertia, contact, and motion blur. No cuts, duplicated limbs, geometry drift, invented captions, or watermarks."
+    }
+  },
+  "zh": {
+    "1": {
+      "title": "尴尬晚宴中的大象",
+      "description": "根据官方预览重构的镜头，用于测试比例、遮挡、人物反应与室内连续性。",
+      "content": "一头照片级真实的大象不可思议地站在一间温暖灯光的小餐厅里，现场正在举行正式晚宴。六名成年人围坐在摆有烤肉、蜡烛、鲜花和酒杯的餐桌旁。大象占据房间后方，却没有破坏墙壁或家具；它把鼻子伸向前方，客人注意到它后先克制地惊讶，随后笑起来。采用与人眼等高的一镜到底，轻微手持漂移，自然视线关系，可信接触阴影，大象比例始终一致，暖色实景灯，室内底噪，轻微餐具声、椅子移动声与大象柔和呼吸声。不要剪切，不要复制客人，不要改变餐桌布局。"
+    },
+    "2": {
+      "title": "翻滚下草坡的熊猫幼崽",
+      "description": "Meta 的简短动物运动提示，用于观察身体连续性、接触物理、毛发和自然镜头反应。",
+      "content": "一只熊猫幼崽在小草坡上头朝下连续翻滚。"
+    },
+    "3": {
+      "title": "官方预览：音画同步与高速动作连续性",
+      "description": "透明标注为 Meta 官方 Muse Video 预览重构，用于检验提示词遵循、时间连续性、音画同步和物理可信的高速动作。",
+      "content": "为保持执行结果一致，标准提示词保留英文；下面是本地化意图摘要：\n\nA man juggles three oranges, adds a fourth, drops them all, and takes a bow anyway. Warm natural morning light, gentle slow motion. A single continuous approximately 10-second moment with a clear beginning, turn, and payoff. AUDIO: quiet room tone with crisp foley. Photorealistic, natural lighting and physics, believable real-world footage. Not a cartoon, not stylized."
+    },
+    "4": {
+      "title": "恰好五只小鸭登上台阶",
+      "description": "严格保持五只动物稳定，通过最后一只的延迟动作构成障碍与解决。",
+      "content": "一只母鸭带着恰好五只小鸭排成一列走向台阶；第五只也是最小的一只在台阶前挣扎，随后跳上去重新加入队伍。总数必须恰好为五只，并且整段视频始终是同样五只。绝不添加、移除、复制或改变小鸭数量；从头到尾保持五只都可见且一致。温暖室内灯光，真实家庭录像质感，略不完美的自然手持构图。约10秒的一镜到底，开端、障碍和结果清楚。音频：轻柔蹼足声、小声啾鸣、室内底噪、台阶刮擦声，最后一只成功时发出明亮叫声。"
+    },
+    "5": {
+      "title": "半结冰池塘旁的夜间漫步",
+      "description": "围绕步行晃动、落雪、倒影、环境声与连续主观视角构成的沉浸场景。",
+      "content": "第一人称视角，夜间沿着积雪郊区公园内一座半结冰的小池塘边缘散步。岸边排列着覆雪的芦苇和香蒲，新雪缓缓落下。暖橙色路灯柔和倒映在深色未结冰水面上。氛围宁静：未冻水流的细微声、掠过芦苇的轻风、被雪吸收的远处寂静和轻柔踏雪声。自然步行手持镜头，电影感，冥想气质。"
+    },
+    "6": {
+      "title": "Blush Fizz 气泡柠檬水产品短片",
+      "description": "一支十秒饮料广告，用于检验标签稳定性、液体运动、气泡、配料连续性、微距焦点和品牌收尾。",
+      "content": "为虚构粉色气泡柠檬水“BLUSH FIZZ”制作一支明亮的十秒桌面广告。开场是一只冰冷玻璃瓶斜放在碎冰中，周围有半只柠檬、覆盆子、薄荷、淡粉花瓣和凝结水珠。奶油色标签上的“BLUSH FIZZ”和“SPARKLING LEMONADE”必须始终清晰可读且不变形。切到侧面微距，瓶子把半透明粉色柠檬水连续倒入装有冰块、柠檬片、覆盆子和薄荷的高杯。展示上升气泡、真实折射、湿润杯壁和细小飞溅，不改变瓶子或配料数量。结尾用近距离英雄镜头展示装满的气泡饮料、柠檬轮、覆盆子、薄荷枝，以及右下角同一个虚构标志。粉色与薄荷色影棚，明亮柔光，浅景深，流畅产品运镜，清晰的倒水声和气泡声。不要手、人物、扭曲标签、额外文字或重复水果。"
+    },
+    "7": {
+      "title": "用定格气流讲解伯努利原理",
+      "description": "一段桌面教育短片，用可读的实体道具呈现压力、速度与升力，并保持统一的定格布景。",
+      "content": "制作一段 12 秒定格动画教育视频，在手工课堂桌面上解释伯努利原理。使用纸箭头、压力标签卡、狭窄纸通道、轻质小球和两条悬挂纸带。俯拍开始：缓慢气流与间距较大的箭头，标签为“低速 / 高压”。压窄通道，让箭头移动更快，并替换为“高速 / 低压”。随后侧拍两条纸带在中间气流经过时彼此靠近，再展示小球悬浮在向上的气流中。所有道具材质和形态一致，以细小、可触感的步进移动。暖色台灯、纸张纹理、清晰英文标签、固定俯拍与近距离侧拍、轻柔滴答和呼呼声。不要出现手、额外公式或变形文字。"
+    },
+    "8": {
+      "title": "保持面部连续性的幼年熊猫翻滚",
+      "description": "以可复用指令和可核验结果媒体测试“保持面部连续性的幼年熊猫翻滚”的来源明确案例。",
+      "content": "本地化版本：保留英文基准提示词的视觉意图、主体连续性和全部约束。\n\nCreate an 8-second photorealistic nature video of a baby panda tumbling gently down a soft grassy slope in a bright meadow. Keep the panda’s facial features, fur pattern, body proportions, and eye line consistent through every movement. Start with a medium close-up as it loses balance and rolls naturally, then follow with a low, slightly wider camera move as it settles on the grass and looks toward the lens. Preserve one continuous meadow geography, stable daylight, believable contact with the ground, soft fur motion, and realistic inertia. Use clean natural ambience: light wind, grass rustle, small impacts, and a quiet panda vocalization. No cuts, morphing, duplicated animals, floating limbs, text, subtitles, or watermarks."
+    },
+    "9": {
+      "title": "官方能力测试：原生音频与时间连续性",
+      "description": "透明重构 Meta 官方 Muse Video 介绍，用于检验提示词遵循、视觉保真、时间连续性、音画同步和物理可信的高速动作。",
+      "content": "为保持执行结果一致，标准提示词保留英文；下面是本地化意图摘要：\n\nCreate an 8-second photorealistic video that tests prompt adherence, visual fidelity, temporal consistency, audio-video synchronization, and physically accurate fast motion. A courier sprints through a rain-slick urban plaza, vaults a low barrier, and slides to a stop beside a ringing bicycle bell. Keep the same subject, clothing, architecture, lighting, and wet-ground geometry throughout one continuous shot. Sync footsteps, fabric movement, water splashes, and the bell with visible actions. Use a stabilized handheld camera move with believable inertia, contact, and motion blur. No cuts, duplicated limbs, geometry drift, invented captions, or watermarks."
+    }
+  }
+}

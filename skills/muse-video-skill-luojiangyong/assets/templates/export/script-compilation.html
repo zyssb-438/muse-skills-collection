@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{project.title}} — 多模型编译交付控制台（Phase 7.5）</title>
+<style>
+  /* ── Phase 7.5 交互式多模型交付控制台（零外部 JS 依赖，与分镜板双向实时联动）── */
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+
+  :root {
+    --bg: #faf9f5;
+    --card-bg: #ffffff;
+    --surface: #f5f3ef;
+    --text: #141413;
+    --text-secondary: #666;
+    --accent: #cc785c;
+    --accent-dark: #a95b41;
+    --ok: #1e7f46;
+    --ok-bg: #e6f4ea;
+    --warn: #8a6d18;
+    --warn-bg: #fdf3d8;
+    --err: #a33333;
+    --err-bg: #fde8e8;
+    --border: #e0ddd5;
+    --shadow: 0 1px 3px rgba(0,0,0,0.07);
+    --shadow-open: 0 4px 14px rgba(0,0,0,0.10);
+    --radius: 10px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--bg);
+    padding: 1.75rem;
+  }
+
+  .wrap { max-width: 1260px; margin: 0 auto; }
+
+  /* ── Header ── */
+  .header {
+    margin-bottom: 1.25rem;
+    padding-bottom: 1.1rem;
+    border-bottom: 2px solid var(--accent);
+  }
+  .header-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.9rem; }
+  .header h1 { font-size: 1.68rem; font-weight: 700; margin-bottom: 0.2rem; }
+  .header .subtitle { font-size: 0.87rem; color: var(--text-secondary); }
+
+  .nav-links { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+  .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    text-decoration: none;
+    padding: 0.4rem 0.82rem;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    border: 1px solid var(--border);
+    background: var(--card-bg);
+    color: var(--text);
+    transition: all 0.15s ease;
+  }
+  .nav-link:hover { border-color: var(--accent); color: var(--accent); }
+
+  .summary { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.85rem; align-items: center; }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.22em 0.8em;
+    border-radius: 999px;
+    background: #f0ede6;
+    font-size: 0.81rem;
+    font-weight: 600;
+  }
+  .chip.model { background: var(--accent); color: #fff; }
+  .chip.channel { background: #263238; color: #fff; }
+  .chip.assets { background: #e8eef8; color: #244b8a; }
+  .chip.q-GOOD, .chip.s-measured { background: var(--ok-bg); color: var(--ok); }
+  .chip.q-DEGRADED, .chip.s-doc-inferred { background: var(--warn-bg); color: var(--warn); }
+  .chip.q-INSUFFICIENT { background: var(--err-bg); color: var(--err); }
+
+  /* ── Quick Action & Local Paths Bar ── */
+  .control-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    margin-top: 0.9rem;
+    padding: 0.75rem 0.95rem;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 0.83rem;
+  }
+  .root-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.55rem; }
+  .root-row label { font-weight: 600; color: var(--text-secondary); white-space: nowrap; }
+  .root-row input {
+    flex: 1;
+    min-width: 240px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.81rem;
+    padding: 0.32rem 0.58rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text);
+  }
+  .mega-copy-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55rem;
+    padding-top: 0.55rem;
+    border-top: 1px dashed var(--border);
+  }
+
+  /* ── View Tabs ── */
+  .tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.2rem; }
+  .tab-btn {
+    border: 1px solid var(--border);
+    background: var(--card-bg);
+    color: var(--text);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-size: 0.87rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .tab-btn:hover { border-color: var(--accent); }
+  .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: flex; flex-direction: column; gap: 1rem; }
+
+  /* ── Buttons ── */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    border: 1px solid var(--border);
+    background: var(--card-bg);
+    color: var(--text);
+    padding: 0.28rem 0.68rem;
+    border-radius: 6px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.12s ease;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn.primary:hover { background: var(--accent-dark); color: #fff; }
+  .btn.dark { background: #263238; color: #fff; border-color: #263238; }
+  .btn.dark:hover { background: #37474f; color: #fff; }
+  .btn.copied { background: var(--ok-bg); color: var(--ok); border-color: var(--ok); }
+
+  /* ── Cards & Shot Details ── */
+  .card, details.shot {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: box-shadow 0.2s ease;
+  }
+  details.shot[open] { box-shadow: var(--shadow-open); }
+  details.shot.is-done summary.shot-head, .card.is-done .card-head { background: #eef6f0; }
+  .flash-target { box-shadow: 0 0 0 3px var(--accent), var(--shadow-open) !important; }
+
+  summary.shot-head, .card-head {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    padding: 0.78rem 1rem;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+  }
+  summary.shot-head { cursor: pointer; list-style: none; }
+  summary.shot-head::-webkit-details-marker { display: none; }
+
+  .shot-check { width: 16px; height: 16px; accent-color: var(--ok); cursor: pointer; }
+  .shot-id { font-weight: 700; font-size: 1.02rem; color: var(--accent); min-width: 2.6em; }
+  .shot-meta { font-size: 0.82rem; color: var(--text-secondary); }
+  .head-actions { margin-left: auto; display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+
+  .badge {
+    display: inline-block;
+    padding: 0.12em 0.55em;
+    border-radius: 5px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    background: #ece9e1;
+    color: var(--text);
+  }
+  .badge.intent { background: #e8eef8; color: #244b8a; }
+  .badge.mode { background: #f2e8f8; color: #67318c; }
+  .badge.count { background: #fff3dc; color: #8a5600; }
+  .shot-q { font-size: 0.8rem; font-weight: 700; }
+  .shot-q.q-GOOD { color: var(--ok); }
+  .shot-q.q-DEGRADED { color: var(--warn); }
+  .shot-q.q-INSUFFICIENT { color: var(--err); }
+
+  .shot-body, .card-body { padding: 1rem; display: flex; flex-direction: column; gap: 0.9rem; }
+
+  /* Storyboard preview banner inside shot card */
+  .sb-preview-strip {
+    display: flex;
+    gap: 0.85rem;
+    align-items: center;
+    padding: 0.65rem 0.8rem;
+    background: #fbfaf7;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  .sb-preview-img {
+    width: 168px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+  .sb-preview-text { flex: 1; min-width: 0; font-size: 0.84rem; }
+  .sb-preview-desc { font-weight: 500; color: var(--text); margin-bottom: 0.25rem; }
+
+  .block-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+  }
+  .block h3 {
+    font-size: 0.77rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-secondary);
+  }
+
+  pre {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.81rem;
+    line-height: 1.55;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.72rem 0.9rem;
+    white-space: pre-wrap;
+    word-break: break-word;
+    max-height: 460px;
+    overflow-y: auto;
+  }
+
+  /* ── Asset Rows & Drawer ── */
+  .ref-row {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    flex-wrap: wrap;
+    padding: 0.45rem 0;
+    border-bottom: 1px dashed var(--border);
+    font-size: 0.82rem;
+  }
+  .ref-row:last-child { border-bottom: none; }
+  .ref-idx {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-weight: 700;
+    color: var(--accent);
+    min-width: 6.4em;
+  }
+  .ref-path {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.77rem;
+    background: var(--surface);
+    padding: 0.16rem 0.45rem;
+    border-radius: 4px;
+    word-break: break-all;
+  }
+  .ref-meta { color: var(--text-secondary); font-size: 0.77rem; }
+  .ref-pend { color: var(--warn); font-weight: 600; font-size: 0.77rem; }
+  .ref-miss { color: var(--err); font-weight: 600; font-size: 0.77rem; }
+  .ref-thumb { max-height: 60px; max-width: 108px; border-radius: 6px; border: 1px solid var(--border); object-fit: cover; }
+  .ref-empty { color: var(--text-secondary); font-size: 0.84rem; }
+
+  .output-path-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.55rem 0.75rem;
+    background: #f4f7f5;
+    border: 1px solid #d5e4da;
+    border-radius: 8px;
+    font-size: 0.81rem;
+  }
+
+  .drawer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 0.75rem;
+  }
+  .drawer-item {
+    display: flex;
+    gap: 0.7rem;
+    align-items: flex-start;
+    padding: 0.65rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  .drawer-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.25rem; }
+
+  .warn-box {
+    background: var(--warn-bg);
+    border: 1px solid #ecd9a0;
+    border-radius: 8px;
+    padding: 0.6rem 0.9rem;
+    font-size: 0.84rem;
+  }
+  .warn-box ul { margin-left: 1.2em; }
+
+  .progress-bar { font-size: 0.82rem; color: var(--ok); font-weight: 700; margin-left: auto; }
+  .foot { margin: 1.6rem auto 0; text-align: center; font-size: 0.78rem; color: var(--text-secondary); }
+</style>
+</head>
+<body data-project-title="{{project.title}}">
+<div class="wrap">
+
+  <header class="header">
+    <div class="header-top">
+      <div>
+        <h1>{{project.title}} — 编译交付控制台</h1>
+        <div class="subtitle">Phase 7.5 多模型·多载体编译 —— 支持一键复制全套素材路径/输出路径/Prompt，与 3×3 分镜板双向实时联动</div>
+      </div>
+      <nav class="nav-links">
+        {{compilation.nav_links_html}}
+      </nav>
+    </div>
+
+    <div class="summary">
+      <span class="chip model">🎯 {{compilation.target_model}}</span>
+      <span class="chip channel">📦 {{compilation.channel_label}}</span>
+      <span class="chip s-{{compilation.adapter_status}}">{{compilation.adapter_status_label}}</span>
+      <span class="chip assets">📎 {{compilation.asset_stats_label}}</span>
+      <span class="chip">⏱ {{compilation.total_duration}}</span>
+      <span class="chip">💰 {{compilation.est_cost}}</span>
+      <span class="chip q-{{compilation.worst_quality}}">🏷 {{compilation.worst_quality}}</span>
+      <span class="progress-bar" id="progressText">✅ 已完成 0 / {{compilation.shot_count}} 镜</span>
+    </div>
+
+    <div class="control-panel">
+      <div class="root-row">
+        <label for="rootInput">📂 本机根路径（修改后全页路径与一键复制内容实时同步）：</label>
+        <input id="rootInput" type="text" value="{{compilation.base_root}}" data-default-root="{{compilation.base_root}}" />
+        <button class="btn" type="button" onclick="resetRoot()">重置路径</button>
+      </div>
+      <div class="root-row">
+        <label>💾 视频输出根目录：</label>
+        <code class="ref-path" id="outputRootCode" data-rel-path="{{compilation.output_root_rel}}" data-copy-value="{{compilation.output_root_abs}}">{{compilation.output_root_abs}}</code>
+        <button class="btn" type="button" onclick="copyCodeById('outputRootCode', this)">📋 复制输出根目录</button>
+      </div>
+      <div class="mega-copy-bar">
+        <button class="btn primary" type="button" onclick="copyById('master-bundle-md', this)">📋 一键复制全片完整执行包（含全部参考图 + {{compilation.shot_count}} 镜分镜图 + 输出路径 + 全部 Prompt）</button>
+        <button class="btn dark" type="button" onclick="copyById('all-paths-txt', this)">📋 一键复制全部素材路径清单（{{compilation.unique_asset_count}} 张）</button>
+        <span class="shot-meta">复制后可直接粘贴给 WorkBuddy / 笔记 / Google Flow 对照执行</span>
+      </div>
+    </div>
+
+    <pre id="master-bundle-md" class="path-aware" style="display:none">{{compilation.master_bundle_md_esc}}</pre>
+    <pre id="all-paths-txt" class="path-aware" style="display:none">{{compilation.all_paths_txt_esc}}</pre>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab-btn {{compilation.tab_api_active}}" data-tab="panel-shots" onclick="switchTab('panel-shots', this)">🎬 逐镜详单 &amp; API / CLI</button>
+    <button class="tab-btn {{compilation.tab_agent_active}}" data-tab="panel-agent" onclick="switchTab('panel-agent', this)">🤖 通用 Agent 一键任务书（WorkBuddy）</button>
+    <button class="tab-btn {{compilation.tab_studio_active}}" data-tab="panel-studio" onclick="switchTab('panel-studio', this)">🎨 Web 工作台操作卡（Google Flow 等）</button>
+  </nav>
+
+  <!-- ══ TAB 1: Per-Shot Details & API/CLI ══ -->
+  <section id="panel-shots" class="tab-panel {{compilation.tab_api_active}}">
+{{#each model_compilation.shots}}
+    <details class="shot" id="shot-{{shot_id}}" data-shot-id="{{shot_id}}" {{#if _quality_open}}open{{/if}}>
+      <summary class="shot-head">
+        <input class="shot-check" type="checkbox" data-check-shot="{{shot_id}}" onclick="event.stopPropagation(); toggleShotDone('{{shot_id}}', this.checked)" title="标记该镜已生成（同步到分镜板）" />
+        <span class="shot-id">{{shot_id}}</span>
+        <span class="shot-meta">Scene {{scene_id}} · {{duration}}s · {{resolution}}</span>
+        <span class="badge count">📎 {{_asset_count_badge}}</span>
+        <span class="badge intent">{{_intent_label}}</span>
+        <span class="badge mode">{{_prompt_mode_label}}</span>
+        {{#if sub_model}}<span class="badge">{{sub_model}}</span>{{/if}}
+        <span class="head-actions" onclick="event.stopPropagation()">
+          <button class="btn primary" type="button" onclick="copyById('shot-pack-{{shot_id}}', this)">📋 一键复制本镜全套</button>
+          {{#if _sb_jump_href}}<a class="btn" href="{{_sb_jump_href}}">🖼 分镜 #{{panel_id}}</a>{{/if}}
+          <span class="shot-q q-{{_quality.overall}}">🏷 {{_quality.overall}}</span>
+        </span>
+      </summary>
+      <div class="shot-body">
+        <pre id="shot-pack-{{shot_id}}" class="path-aware" style="display:none">{{_shot_full_pack_esc}}</pre>
+
+        {{#if _sb_preview_html}}{{_sb_preview_html}}{{/if}}
+
+        <div class="output-path-box">
+          <b>💾 建议输出路径：</b>
+          <code class="ref-path" id="out-file-{{shot_id}}" data-rel-path="{{_output_file_rel}}" data-copy-value="{{_output_file_abs}}">{{_output_file_abs}}</code>
+          <button class="btn" type="button" onclick="copyCodeById('out-file-{{shot_id}}', this)">📋 复制输出路径</button>
+          <code id="out-dir-{{shot_id}}" data-rel-path="{{_output_dir_rel}}" data-copy-value="{{_output_dir_abs}}" style="display:none">{{_output_dir_abs}}</code>
+          <button class="btn" type="button" onclick="copyCodeById('out-dir-{{shot_id}}', this)">📁 复制输出目录</button>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h3>编译后 Prompt（{{_prompt_style_label}}）</h3>
+            <button class="btn primary" type="button" onclick="copyFromSibling(this)">📋 复制 Prompt</button>
+          </div>
+          <pre class="copy-target">{{_compiled_prompt_esc}}</pre>
+        </div>
+
+        <div class="block">
+          <div class="block-head">
+            <h3>多模态参考素材（{{_asset_count_badge}} · 按优先级排序 · 本机路径一键复制）</h3>
+          </div>
+          {{_refs_html}}
+        </div>
+
+        {{#if _subtitles}}
+        <div class="block">
+          <h3>字幕（后期烧录 spec · 不进视频 Prompt）</h3>
+          <div class="shot-meta">{{_subtitles}}</div>
+        </div>
+        {{/if}}
+
+        {{#if _upload_steps_esc}}
+        <div class="block">
+          <div class="block-head">
+            <h3>Step 1 · 资产上传前置命令</h3>
+            <button class="btn" type="button" onclick="copyFromSibling(this)">📋 复制上传命令</button>
+          </div>
+          <pre class="copy-target path-aware">{{_upload_steps_esc}}</pre>
+        </div>
+        {{/if}}
+
+        <div class="block">
+          <div class="block-head">
+            <h3>{{_exec_label}}</h3>
+            <button class="btn primary" type="button" onclick="copyFromSibling(this)">📋 复制执行指令</button>
+          </div>
+          <pre class="copy-target path-aware">{{_exec_payload_esc}}</pre>
+        </div>
+
+        {{#if _camera_control_esc}}
+        <div class="block">
+          <div class="block-head">
+            <h3>结构化运镜参数（camera_control）</h3>
+            <button class="btn" type="button" onclick="copyFromSibling(this)">📋 复制 JSON</button>
+          </div>
+          <pre class="copy-target">{{_camera_control_esc}}</pre>
+        </div>
+        {{/if}}
+
+        <div class="block">
+          <h3>成本估算</h3>
+          <div class="shot-meta">预估成本：{{_cost_display}}</div>
+        </div>
+
+        {{#if _quality_warnings_html}}<div class="warn-box"><b>质量警告</b><ul>{{_quality_warnings_html}}</ul></div>{{/if}}
+      </div>
+    </details>
+{{/each}}
+  </section>
+
+  <!-- ══ TAB 2: General Agent Handoff (WorkBuddy / OpenClaw) ══ -->
+  <section id="panel-agent" class="tab-panel {{compilation.tab_agent_active}}">
+    <div class="card">
+      <div class="card-head">
+        <b>🤖 通用执行 Agent 一键交接（WorkBuddy / OpenClaw 等）</b>
+        <span class="shot-meta">已自动嵌入真实本机绝对路径、素材引用数量、落盘目录与命名契约 —— 点击按钮直接粘贴进对话框</span>
+        <button class="btn primary" style="margin-left:auto" type="button" onclick="copyById('agent-full-md', this)">📋 一键复制全片完整任务书</button>
+      </div>
+      <pre id="agent-full-md" class="path-aware" style="display:none">{{compilation.agent_full_md_esc}}</pre>
+    </div>
+    {{compilation.agent_groups_html}}
+  </section>
+
+  <!-- ══ TAB 3: Web Studio Runbook (Google Flow / Web UIs) ══ -->
+  <section id="panel-studio" class="tab-panel {{compilation.tab_studio_active}}">
+    <div class="card">
+      <div class="card-head">
+        <b>Step 0 · 批量入库 &amp; 全局参考抽屉（{{compilation.ingredient_count}} 张全局 Ingredients）</b>
+        <span class="shot-meta">💡 Flow 实测动线：主角三视图建入「角色」，全选 <code>frames/</code> 其余图片拖入「库」→ 对话框附「分镜图 + 角色/产品（总计 ≤3 项）」直接贴下方 Flow 指令（720p 约 3 点/秒；出片后右上角直接选 <b>1080p 已高清重塑</b> 下载）</span>
+        <button class="btn primary" style="margin-left:auto" type="button" onclick="copyById('studio-full-md', this)">📋 一键复制完整 Flow 操作卡（含全部路径+Prompt）</button>
+      </div>
+      <pre id="studio-full-md" class="path-aware" style="display:none">{{compilation.studio_full_md_esc}}</pre>
+      <div class="card-body">
+        {{compilation.studio_drawer_html}}
+      </div>
+    </div>
+
+    {{compilation.studio_cards_html}}
+
+    <div class="card">
+      <div class="card-head">
+        <b>Step 末尾 · 时间轴拼装 / SceneBuilder 衔接建议</b>
+      </div>
+      <div class="card-body">
+        {{compilation.shot_chain_html}}
+      </div>
+    </div>
+  </section>
+
+  <div class="foot">Generated by Muse Video Skill · export_html.py v{{_version}} · {{_generated_at}}</div>
+</div>
+
+<script>
+(function() {
+  const projTitle = document.body.getAttribute('data-project-title') || 'default';
+  const STORAGE_KEY = 'muse_video_done::' + projTitle;
+  const rootInput = document.getElementById('rootInput');
+  const defaultRoot = rootInput ? rootInput.getAttribute('data-default-root') || '' : '';
+
+  const originalTexts = new Map();
+  document.querySelectorAll('.path-aware').forEach((el, idx) => {
+    const key = 'pa_' + idx;
+    el.setAttribute('data-pa-key', key);
+    originalTexts.set(key, el.textContent);
+  });
+
+  function normalizeSep(rootVal, relPath) {
+    const cleanRoot = rootVal.replace(/[\\/]+$/, '');
+    const cleanRel = relPath.replace(/^[\\/]+/, '');
+    const useBackslash = cleanRoot.includes('\\') || /^[A-Za-z]:/.test(cleanRoot);
+    return useBackslash
+      ? cleanRoot + '\\' + cleanRel.replace(/\//g, '\\')
+      : cleanRoot + '/' + cleanRel.replace(/\\/g, '/');
+  }
+
+  function applyRootPath() {
+    if (!rootInput) return;
+    const newRoot = rootInput.value.trim();
+    if (!newRoot) return;
+
+    document.querySelectorAll('[data-rel-path]').forEach(el => {
+      const rel = el.getAttribute('data-rel-path');
+      if (!rel) return;
+      const full = normalizeSep(newRoot, rel);
+      el.textContent = full;
+      el.setAttribute('data-copy-value', full);
+    });
+
+    if (defaultRoot) {
+      const altDefaultSlash = defaultRoot.replace(/\\/g, '/');
+      const newSlash = newRoot.replace(/\\/g, '/');
+      document.querySelectorAll('.path-aware').forEach(el => {
+        const orig = originalTexts.get(el.getAttribute('data-pa-key')) || '';
+        let updated = orig.split(defaultRoot).join(newRoot);
+        if (altDefaultSlash !== defaultRoot) {
+          updated = updated.split(altDefaultSlash).join(newSlash);
+        }
+        el.textContent = updated;
+      });
+    }
+  }
+
+  if (rootInput) rootInput.addEventListener('input', applyRootPath);
+
+  window.resetRoot = function() {
+    if (!rootInput) return;
+    rootInput.value = defaultRoot;
+    applyRootPath();
+  };
+
+  window.switchTab = function(panelId, btn) {
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    const target = document.getElementById(panelId);
+    if (target) target.classList.add('active');
+    if (btn) btn.classList.add('active');
+  };
+
+  function flashCopied(btn) {
+    const orig = btn.textContent;
+    btn.classList.add('copied');
+    btn.textContent = '✅ 已复制';
+    setTimeout(() => {
+      btn.classList.remove('copied');
+      btn.textContent = orig;
+    }, 1500);
+  }
+
+  async function writeClipboard(text, btn) {
+    try {
+      await navigator.clipboard.writeText(text);
+      flashCopied(btn);
+    } catch (e) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      flashCopied(btn);
+    }
+  }
+
+  window.copyFromSibling = function(btn) {
+    const block = btn.closest('.block, .card');
+    if (!block) return;
+    const pre = block.querySelector('.copy-target');
+    if (pre) writeClipboard(pre.textContent, btn);
+  };
+
+  window.copyById = function(id, btn) {
+    const el = document.getElementById(id);
+    if (el) writeClipboard(el.textContent, btn);
+  };
+
+  window.copyCodeById = function(id, btn) {
+    const el = document.getElementById(id);
+    if (el) writeClipboard(el.getAttribute('data-copy-value') || el.textContent, btn);
+  };
+
+  window.copyPathBtn = function(btn) {
+    const row = btn.closest('.ref-row, .drawer-item, .studio-path-line, .output-path-box');
+    if (!row) return;
+    const code = row.querySelector('[data-copy-value]');
+    if (code) writeClipboard(code.getAttribute('data-copy-value') || code.textContent, btn);
+  };
+
+  function loadDoneMap() {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch { return {}; }
+  }
+  function saveDoneMap(map) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(map)); } catch {}
+  }
+  function refreshProgress() {
+    const map = loadDoneMap();
+    const allIds = new Set();
+    document.querySelectorAll('[data-check-shot]').forEach(cb => {
+      const sid = cb.getAttribute('data-check-shot');
+      allIds.add(sid);
+      cb.checked = !!map[sid];
+    });
+    document.querySelectorAll('[data-shot-id]').forEach(el => {
+      el.classList.toggle('is-done', !!map[el.getAttribute('data-shot-id')]);
+    });
+    const doneCount = Array.from(allIds).filter(id => map[id]).length;
+    const el = document.getElementById('progressText');
+    if (el) el.textContent = '✅ 已完成 ' + doneCount + ' / ' + allIds.size + ' 镜';
+  }
+  window.toggleShotDone = function(shotId, checked) {
+    const map = loadDoneMap();
+    map[shotId] = !!checked;
+    saveDoneMap(map);
+    refreshProgress();
+  };
+
+  function jumpToHash() {
+    const h = (location.hash || '').replace('#', '');
+    if (!h) return;
+    // If active tab is studio and hash is shot-S01, prefer studio-S01 when visible
+    const studioActive = document.getElementById('panel-studio')?.classList.contains('active');
+    let target = null;
+    if (studioActive && h.startsWith('shot-')) {
+      target = document.getElementById('studio-' + h.slice(5));
+    }
+    if (!target) target = document.getElementById(h);
+    if (!target) return;
+    const parentPanel = target.closest('.tab-panel');
+    if (parentPanel && !parentPanel.classList.contains('active')) {
+      const btn = document.querySelector('.tab-btn[data-tab="' + parentPanel.id + '"]');
+      window.switchTab(parentPanel.id, btn);
+    }
+    if (target.tagName === 'DETAILS') target.open = true;
+    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    target.classList.add('flash-target');
+    setTimeout(() => target.classList.remove('flash-target'), 2000);
+  }
+
+  refreshProgress();
+  jumpToHash();
+  window.addEventListener('storage', refreshProgress);
+  window.addEventListener('hashchange', jumpToHash);
+})();
+</script>
+</body>
+</html>
